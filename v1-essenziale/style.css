@@ -1,0 +1,5 @@
+body{margin:0;background:#FFFFFF}
+a{color:#1A1A1A;text-decoration:none}a:hover{color:#6B6B6B}
+input,textarea{font:inherit}
+
+html{scroll-behavior:smooth}

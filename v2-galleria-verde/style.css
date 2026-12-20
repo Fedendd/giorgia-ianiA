@@ -1,0 +1,18 @@
+body{margin:0;background:#FBFBF9}
+a{color:#1C1B1A;text-decoration:none}a:hover{color:#9E2A1E}
+input,textarea{font:inherit}
+.gi-hero a{color:#E9EFE6}.gi-hero a:hover{color:#FFFFFF}
+.gi-works>a:nth-child(3n+2){margin-top:120px}
+.gi-works>a img{transition:opacity .2s}.gi-works>a:hover img{opacity:.88}
+:focus-visible{outline:2px solid #9E2A1E;outline-offset:3px}
+@media (max-width:820px){.gi-works{grid-template-columns:repeat(2,minmax(0,1fr))!important}.gi-works>a:nth-child(3n+2){margin-top:0}.gi-works>a:nth-child(2n){margin-top:64px}}
+@media (max-width:520px){.gi-works{grid-template-columns:minmax(0,1fr)!important}.gi-works>a:nth-child(2n){margin-top:0}}
+
+
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+.gi-lb{position:fixed;inset:0;background:rgba(20,28,23,.95);display:none;align-items:center;justify-content:center;flex-direction:column;gap:16px;padding:72px 24px 24px;z-index:10}
+.gi-lb.on{display:flex}
+.gi-lb img{max-width:100%;max-height:78vh;object-fit:contain}
+.gi-lb p{color:#E9EFE6;margin:0;text-align:center;font-family:'Hanken Grotesk',sans-serif}
+.gi-lb button{position:absolute;top:16px;right:16px;min-height:48px;padding:0 18px;background:transparent;color:#F4F6F1;border:1px solid #6B8574;font:inherit;font-size:15px;cursor:pointer}
