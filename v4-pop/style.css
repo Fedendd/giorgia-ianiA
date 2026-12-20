@@ -68,3 +68,11 @@ section{padding:clamp(72px,9vw,120px) 0}
 footer{border-top:2px solid var(--ink);padding:24px 0 40px;font-size:15px;color:var(--muted)}
 footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ticker div{animation:none}*{transition:none!important}}
+.slot{object-fit:cover;width:100%;padding:0}
+.shows small{display:block;font-size:16px;color:var(--muted);font-weight:400}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;margin-top:48px;max-width:860px}
+.shots .frame{position:relative}
+.shots .frame::before{content:"";position:absolute;inset:0;background:var(--c);transform:translate(12px,12px)}
+.shots img{position:relative;width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border:3px solid var(--ink)}
+@media (max-width:540px){.shots{grid-template-columns:minmax(0,1fr)}}
+.contact .big.mail{font-size:clamp(24px,4.6vw,64px)}
